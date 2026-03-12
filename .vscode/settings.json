@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^bash patch-claude-code\\.sh --dry-run$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
